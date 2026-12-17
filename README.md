@@ -23,7 +23,9 @@ of the small ones.
   load the data, build the segment axes, calculate the angles and plot
 - **Sample Workflow**: Jupyter notebook with a literature review on joint
   angles, and working examples
-- **Visualizations**: Plots of gimbal lock and of the knee and ankle angles
+- **Visualizations**: Plots of gimbal lock, of the knee and ankle angles, of
+  the knee angles after a data-driven knee axis correction, and of angle
+  wrapping
 
 ## Background
 
@@ -37,9 +39,11 @@ orientation can therefore give different numbers.
 
 The notebook covers five topics:
 - Joint angle basics (three rotations, and why their order matters)
-- Euler and Cardan angles (sequences and gimbal lock)
+- Euler and Cardan angles (sequences, gimbal lock, angle wrapping, and branch
+  switching)
 - The Joint Coordinate System of Grood and Suntay
-- Knee and ankle angles during walking
+- Knee and ankle angles during walking (with crosstalk and a data-driven knee
+  axis)
 - Clinical interpretation of joint angles
 
 ## Getting Started
